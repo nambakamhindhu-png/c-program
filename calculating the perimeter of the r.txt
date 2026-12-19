@@ -1,0 +1,14 @@
+// calculating the perimeter of the rectangle
+#include <stdio.h>
+void main()
+{
+    int height;
+    int width;
+
+    printf("Input the height of the Rectangle:");
+    scanf("%d",&height);
+    printf("Input the width of the Rectangle:");
+    scanf("%d",&width);
+    float perimeter=2*(height+width);
+    printf("Perimeter of the Rectangle:%f",perimeter);
+}
