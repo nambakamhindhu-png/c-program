@@ -1,0 +1,15 @@
+//check the number is even or odd
+
+#include <stdio.h>
+int main()
+{
+int Number;
+scanf("%d",&Number);
+if(Number%2==0){
+    printf(" %d Number is an even integer",Number);
+}
+else{
+    printf("%d Number is an odd integer",Number);
+}
+return 0;
+}
