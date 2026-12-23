@@ -1,0 +1,85 @@
+//implement a c program to find an highest placement CSE,ECE,MECH 
+#include <stdio.h>
+void main()
+{
+    int CSE,ECE,MECH;
+    printf("Enter the no of students placed in CSE:");
+    scanf("%d",&CSE);
+    printf("Enter the no of students placed in ECE:");
+    scanf("%d",&ECE);
+    printf("Enter the no of students placed in MECH:");
+    scanf("%d",&MECH);
+     if(CSE==ECE==MECH){
+        printf("None of department has got the Highest placement");
+    }
+    else if(CSE<0|ECE<0|MECH<0){
+        printf("input is invalid");
+    }
+    else if(CSE==ECE&&CSE>MECH){
+        printf("Highest placement\nCSE\nECE");
+    }
+    else if(ECE==CSE&&ECE>MECH){
+        printf("Highest placement\nECE\nCSE");
+    }
+    else if(MECH==CSE&&MECH>ECE){
+        printf("Highest placement\nMECH\nCSE");
+    }
+    else if(ECE==CSE&&ECE>MECH){
+        printf("Highest placement\nECE\nCSE");
+    }
+    else if(CSE&&ECE&&CSE>MECH){
+        printf("Highest placement\nCSE\n");
+    }
+    else if(ECE>CSE&&ECE>MECH){
+        printf("Highest placement \n ECE");
+    }
+    else{
+        printf("Highest placement \n MECH");
+    }
+}
+//implement a c program using for loop alphabets using function and loops
+#include <stdio.h>
+void alphabets()
+{
+    for(char a = 'a'; a <= 'z'; a++)
+    {
+        printf("%c ", a);
+    }
+}
+
+int main()
+{
+    alphabets();
+    return 0;
+}
+////implement a c program using function  to calculate an subtraction 
+
+#include<stdio.h>
+int subttraction_of_3num(int a, int b,int c){
+    int d=a-b-c;
+return d;
+}
+int main(){
+   int fund=subttraction_of_3num(100,50,10);
+    printf("subtraction of 3 numbers:%d",fund);
+}
+//implement a c program to calculate an product of numbers using function
+#include<stdio.h>
+int product_of_3num(int a, int b,int c){
+    int d=a*b*c;
+return d;
+}
+int main(){
+   int fund=product_of_3num(2,2,2);
+    printf("product of 3 numbers:%d",fund);
+}
+//implement a c program to calculate an addition a numbers using function
+#include<stdio.h>
+int Addtion(int a, int b,int c){
+    int d=a+b+c;
+return d;
+}
+int main(){
+   int fund= Addtion(13,20,25);
+    printf(" Addtion of three numbers:%d",fund);
+}
