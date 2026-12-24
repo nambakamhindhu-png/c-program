@@ -1,0 +1,107 @@
+//implement a c program that can perform maximum of three large float values using the functions
+
+#include <stdio.h>
+double  values(double a,double b,double c ){
+    if(a>b&&a>c){
+        printf(" a is maximum:%lf",a);
+    }
+    else if(b>a&&b>c){
+        printf(" b is maximum:%lf",b);
+    }
+    else if(c>a&&c>b){
+        printf(" c is maximum:%lf",c);
+    }
+}
+int main()
+{
+    values(5.1234780,3.7890020,5.2050078);
+}
+//to implement a bank application  entry,deposit,withdraw,return balance and exist  by using function to implement an nc program
+#include <stdio.h>
+int amount=5000; 
+void entry(){
+    printf(" welcome to SBI bank!!!\n");
+}
+void deposit(int cost){
+    amount=amount+cost;
+    printf("successfully deposited %d\n",amount);
+}
+void withdraw( int cost){
+    amount=amount-cost;
+    printf(" successfully withraw:%d\n",amount);
+}
+int balance(){
+    return amount;
+}
+void end(){
+    printf("thanks for choosing SBI,Bye!!\n");
+}
+int main()
+{
+    entry();
+    int cost;
+    scanf("%d",&cost);
+    deposit(cost);
+    balance();
+    withdraw(500);
+    balance();
+    end();
+    
+
+    return 0;
+}
+//implement a c program using function to A to Z upper case and lower case for loop
+#include <stdio.h>
+void alphabets()
+{
+    for(char i='a'; i <= 'z'; i++)
+    {
+        printf("%c ", i);
+    }
+        printf("\n");
+    for(char i='A';i<='Z';i++){
+        printf("%c ",i);
+    }
+}
+
+int main()
+{
+    alphabets();
+    return 0;
+}
+//implement a c program using functions and while ;loop 
+
+#include<stdio.h>
+void alphabets()
+{
+    char i = 'A'; 
+while(i<='z'){
+      printf("%c  ",i);
+     i++;
+}
+}
+int main()
+{
+    alphabets();
+    return 0;
+}
+//implement a c program to using do while loop upper case and lower case  both alphabets
+#include <stdio.h>
+int main()
+{
+    char i = 'A';
+    do
+    {
+        printf("%c ",i);
+        i++;
+    }
+    while(i<= 'Z');
+   i = 'a';
+   do {
+        printf("%c ",i);
+        i++;
+    }
+    while(i<= 'z');
+
+    return 0;
+}
