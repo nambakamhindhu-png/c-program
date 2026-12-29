@@ -1,0 +1,48 @@
+//implement a c program that can be used to print the turns of pages a text book contain 100 pages the we perform turns and calculate the last left and right page number as usually revrse of text book
+#include <stdio.h>
+int main(){
+    int n,total_papers=100,turn;
+    printf("total  turn in text book are:");
+    scanf("%d",&n);
+    for(int i=0;i<n;i++){
+     turn=n*2;
+    }
+    int right_page=turn-1;
+    int left_page=turn-2;
+    printf("left_page:%d\n",left_page);
+    printf("right_page:%d\n",right_page);
+    int reverse_turn;
+    for(int j=n;j>0;j--){
+        reverse_turn=total_papers-n*2;
+    }
+    int right=reverse_turn+2;
+    int left=reverse_turn+3;
+    printf(" reverse_turn left_page:%d\n",right);
+    printf(" reverse_turn right_page:%d\n",left);
+    return 0;
+}
+//implement a c program2 Classroom Desk Labeling Problem 
+
+A classroom contains 30 desks.Converted desk numbers into corresponding alphabet labels.
+
+Examples: 2 → B, 5 → E, 26 → Z, 27 → A1, 30 → D1.
+
+
+#include <stdio.h>
+
+int main()
+{
+    int n;
+    scanf("%d",&n);
+    for(int i=1;i<=26;i++){
+        if(n==i){
+            printf("%c",'A'+i-1);
+        }
+    }
+        for(int j=27;j<=30;j++){
+            if(n==j){
+                printf("%c1",'A'+j-27);
+            }
+        }
+   return 0;
+}
