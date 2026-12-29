@@ -1,0 +1,80 @@
+//implementing a c program using array and function method to printing the ssum of elements
+#include <stdio.h>
+void printing(int n){
+    int array[n];
+    int sum=0;
+    printf("input %d elements in the array:\n",n);
+    for(int i=0;i<n;i++){
+        printf("elements-%d:",i);
+        scanf("%d",&array[i]);
+        sum=sum+array[i];
+    }
+printf("sum of elements stored in the array is:%d",sum);
+}
+int main()
+{
+    int n;
+printf("input the number of elements to be stored:\n");
+    scanf("%d",&n);
+    printing(n);
+    
+    return 0;
+}
+//implementing a c program to print the mobile no and and roll no using array concept
+#include<stdio.h>
+#include<string.h>
+
+int main()
+{
+    char rollno[]={"25G01A3225"};
+    long long mobileno[] = {1235678686,68755654576} ;
+    printf("rollno:%s\n",rollno);
+    printf("mobileno:%lld",mobileno[1]);
+
+    return 0;
+}
+//implementing the c oprogram to find the duplicate elements
+#include <stdio.h>
+void printing(int n){
+    int array[n];
+    int count=0;
+    printf("input %d elements in the array:\n",n);
+    for(int i=0;i<n;i++){
+        printf("elements-%d:",i);
+        scanf("%d",&array[i]);
+    }
+    for(int i=0;i<n;i++){
+        if(array[i]==array[i+1]){
+       count=count+1;
+    }
+    }
+printf("total number of duplicate:%d",count);
+}
+int main()
+{
+    int n;
+printf("input the number of elements to be stored:\n");
+    scanf("%d",&n);
+    printing(n);
+    
+    return 0;
+}
+//implement a c program to rerverse of an array 
+#include <stdio.h>
+
+int main()
+{
+  int n,i,j,values[100];
+   printf("the values store in to the array are:");
+   scanf("%d",&n);
+   for(i=0;i<n;i++){
+       printf("elements-%d:",i);
+       scanf("%d", &values[i]);
+   }
+   printf("the arrays :%d\n",values[i]);
+   for(i=n-1;i>=0;i--){
+       printf("reverse of an array:%d ",values[i]);
+   }
+
+    return 0;
+}
