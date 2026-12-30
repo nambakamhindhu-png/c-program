@@ -1,0 +1,16 @@
+//implement a c program to find the length of string withput using strlen()
+#include <stdio.h>
+#include <string.h>
+
+int main()
+{
+    int count=0;
+    char str[]="Hello";
+    for(int i=0;str[i]!='\0';i++){
+        count=count+1;
+    }
+            
+            printf("without using strlen() length of the sting is: %d\n",count);
+            printf("with using strlen() length of the string is:%d",strlen(str));
+   return 0;
+}
